@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "212543526255",
+    "project_id": "nammavastra",
+    "storage_bucket": "nammavastra.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:212543526255:android:b74da6558e897c49f5449a",
+        "android_client_info": {
+          "package_name": "com.example.nammavastra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "212543526255-0bo6hvcsu8abce3upani10r8s5avfl1k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nammavastra",
+            "certificate_hash": "6085878fba489f38ee1f2cf876bb3810ce736498"
+          }
+        },
+        {
+          "client_id": "212543526255-mmoh61482462s1m7fedc9lbiqnhju0np.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCC7xGVDMnMGBzWmdjRMl3OrQF9qG2oJVM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "212543526255-mmoh61482462s1m7fedc9lbiqnhju0np.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
